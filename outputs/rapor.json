@@ -1,0 +1,32 @@
+{
+    "aciklama": "Desen eslesmesi; gerceklik ve gecerlilik kontrol edilmedi.",
+    "taranan_dosya": 3,
+    "bulgu_sayisi": 3,
+    "bulgular": [
+        {
+            "dosya": "alt_klasor/aws.txt",
+            "satir": 1,
+            "tur": "AWS",
+            "severity": "YUKSEK",
+            "maskeli_deger": "AKIA...0000",
+            "oneri": "Gercekse anahtari iptal et ve yenile; kod yerine .env veya Secrets kullan."
+        },
+        {
+            "dosya": "alt_klasor/google.txt",
+            "satir": 1,
+            "tur": "Google",
+            "severity": "YUKSEK",
+            "maskeli_deger": "AIza...0000",
+            "oneri": "Gercekse anahtari iptal et ve yenile; kod yerine .env veya Secrets kullan."
+        },
+        {
+            "dosya": "alt_klasor/openai.txt",
+            "satir": 1,
+            "tur": "OpenAI",
+            "severity": "YUKSEK",
+            "maskeli_deger": "sk-p...0000",
+            "oneri": "Gercekse anahtari iptal et ve yenile; kod yerine .env veya Secrets kullan."
+        }
+    ],
+    "atlananlar": []
+}

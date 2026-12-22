@@ -1,0 +1,3 @@
+*.pdf binary
+outputs/rapor.json -text
+outputs/ozet.md -text
