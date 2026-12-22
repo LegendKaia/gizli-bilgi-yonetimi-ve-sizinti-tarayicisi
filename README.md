@@ -59,7 +59,7 @@ git check-ignore -v .env
 
 Tarayici yerel `.env` dosyalarini da inceleyebilir; Git'in disladigi bir dosya yerelde yine sizinti adayi olabilir.
 
-## Colab Secrets deneyi - ogrencinin tamamlamasi gerekir
+## Colab Secrets deneyi
 
 1. [Google Colab](https://colab.research.google.com/) web sitesinde `colab_secrets.ipynb` dosyasini ac/yukle.
 2. Secrets bolumune `DEMO_API_KEY` adi ve `SADECE_SAHTE_DEMO_DEGERI` degeriyle kayit ekle.
@@ -67,7 +67,7 @@ Tarayici yerel `.env` dosyalarini da inceleyebilir; Git'in disladigi bir dosya y
 4. Erisimi kapatip yeniden calistir; erisim uyarisini gozlemle.
 5. Kendi gozlemini NOTLAR.md'ye yaz. Deger gizliyken ekran goruntusu al.
 
-Notebook hazirdir; Colab hesabinda canli deneme bu paket hazirlanirken yapilmadi.
+22 Aralik 2026 tarihinde Colab web arayuzunde denendi. Erisim acikken sahte deger okundu, deger yazdirilmadi. Erisim kapaliyken izin isteyen pencere acildi; izin verilmediginde TimeoutException alindi ve deger okunamadi.
 
 ## Proje belgeleri
 

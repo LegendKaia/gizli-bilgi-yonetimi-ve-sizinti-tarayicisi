@@ -6,6 +6,6 @@
 - Yinelenen ornekleri kaldirip veri setini AWS, Google ve OpenAI icin uc ayri dosyada duzenledim. Her dosyanin birinci satirinda eslesen, ikinci satirinda eslesmeyen sahte ornek var.
 - Son taramada uc dosya ve uc bulgu elde edildi. Rapor tam anahtar degerini saklamiyor; maskeli deger, dosya ve satir numarasi kullaniliyor.
 - Yerel .env ve .gitignore deneyi gecici Git deposunda sahte degerle test edildi. Gercek API kullanilmadi.
-- Colab Secrets icin not defteri hazir; canli Colab denemesinin sonucu henuz dogrulanmadi.
+- 22 Aralik 2026 tarihinde Colab Secrets icin sahte DEMO_API_KEY degeriyle canli deney yapildi. Erisim acikken deger okundu ve ekrana yazilmadi. Erisim kapatilinca Colab izin istedi; izin verilmedigi zaman TimeoutException alindi ve deger okunamadi.
 
 Kod ve belgelerin hazirlanmasinda yapay zeka destegi kullanildi.
